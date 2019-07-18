@@ -1,5 +1,3 @@
-## Note that the most recent changes to the PanoMoments platform (non-360 PanoMoments) aren't yet reflected in this documentation.
-
 ### Recommended Robotic Panorama Heads 
 
 The most important piece of gear is something called a robotic panorama head. These devices allow you to automatically rotate your camera while capturing frames. See below for a list of compatible robotic panorama heads.
