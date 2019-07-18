@@ -1,5 +1,3 @@
-## Note that the most recent changes to the PanoMoments platform (non-360 PanoMoments) aren't yet reflected in this documentation.
-
 ## Lens Calibration for Physical Rotating Captures
 For each camera/lens combination you will be using, you’ll need to create a NPP calibration template file that contains the necessary information to convert from Fisheye projection to Equirectangular projection. This file includes the following information:
 
