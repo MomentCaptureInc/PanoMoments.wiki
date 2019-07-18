@@ -1,5 +1,3 @@
-## Note that the most recent changes to the PanoMoments platform (non-360 PanoMoments) aren't yet reflected in this documentation. 
-
 ## Capture Overview
 PanoMoments can be captured using rotating camera rigs, 360 video cameras, and even animated with 3D applications like Unity. For photographic content, capturing with a consumer 360 video camera is the easiest way to get started, but a physically rotating camera offers significant advantages: you're able to capture high resolution / high dynamic range images by using large format cameras / lenses and most significantly, you're able to capture parallax along the rotational axis that emulates the human head rotation. This means you can sense 3D depth through motion parallax during the viewing experience, with or without a headset. This is different than stereoscopy, and is actually a more comfortable way for your mind to perceive depth. Below you'll find more information about the capture process, but also make sure to read the [Hardware](/Documentation/hardware.md) and [Lens Calibration](/Documentation/lens_calibration.md) documentation if you're interested in using a rotating camera. Here's the quick rundown:
 
